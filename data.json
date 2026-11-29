@@ -1,11 +1,11 @@
 {
-  "fecha_generacion_utc": "2026-11-28T14:59:55.276268",
+  "fecha_generacion_utc": "2026-11-29T15:00:32.542448",
   "parametro": "PM2.5",
   "total_medidas": 10,
   "medidas": [
     {
-      "datetime_utc": "2026-11-28T14:00:00Z",
-      "value": 25.0,
+      "datetime_utc": "2026-11-29T14:00:00Z",
+      "value": 15.6,
       "latitude": 48.69731,
       "longitude": 19.14181,
       "sensors_id": 17770740,
