@@ -4,7 +4,7 @@ Este informe se genera automáticamente usando **Python**, **OpenAQ v3** y **Git
 
 ## Última actualización
 
-- Fecha de generación (UTC): `2026-12-03T06:10:12.656102`
+- Fecha de generación (UTC): `2026-12-04T14:17:12.511966`
 - Parámetro: `PM2.5`
 - Número de medidas obtenidas: `10`
 
@@ -16,7 +16,7 @@ Este informe se genera automáticamente usando **Python**, **OpenAQ v3** y **Git
 | 2023-08-15T15:00:00Z | 25.0 | 39.95 | 116.47 | 40 | 21 |
 | 2019-03-13T22:30:00Z | 181.0 | 47.913429 | 106.99790699999998 | 42 | 23 |
 | 2017-01-08T07:00:00Z | 148.8 | 52.16077306 | 21.03916667 | 47 | 28 |
-| 2026-12-03T05:00:00Z | 19.556 | 52.1116 | 5.70842 | 50 | 31 |
+| 2026-12-04T13:00:00Z | 20.933 | 52.1116 | 5.70842 | 50 | 31 |
 
 ---
 
