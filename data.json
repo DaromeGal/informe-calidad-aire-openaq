@@ -1,10 +1,10 @@
 {
-  "fecha_generacion_utc": "2026-12-11T22:50:02.504927",
+  "fecha_generacion_utc": "2026-12-12T21:30:42.751710",
   "parametro": "PM2.5",
   "total_medidas": 10,
   "medidas": [
     {
-      "datetime_utc": "2023-08-15T15:00:00+00:00",
+      "datetime_utc": "2023-08-15T15:00:00Z",
       "value": 25.0,
       "latitude": 39.95,
       "longitude": 116.47,
@@ -12,7 +12,7 @@
       "locations_id": 21
     },
     {
-      "datetime_utc": "2019-03-13T22:30:00+00:00",
+      "datetime_utc": "2019-03-13T22:30:00Z",
       "value": 181.0,
       "latitude": 47.913429,
       "longitude": 106.99790699999998,
@@ -20,7 +20,7 @@
       "locations_id": 23
     },
     {
-      "datetime_utc": "2017-01-08T07:00:00+00:00",
+      "datetime_utc": "2017-01-08T07:00:00Z",
       "value": 148.8,
       "latitude": 52.16077306,
       "longitude": 21.03916667,
@@ -28,23 +28,23 @@
       "locations_id": 28
     },
     {
-      "datetime_utc": "2026-12-11T22:00:00+00:00",
-      "value": 5.543,
+      "datetime_utc": "2026-12-12T21:00:00Z",
+      "value": 11.357,
       "latitude": 52.1116,
       "longitude": 5.70842,
       "sensors_id": 50,
       "locations_id": 31
     },
     {
-      "datetime_utc": "2026-12-11T22:00:00+00:00",
-      "value": 14.714,
+      "datetime_utc": "2026-12-12T21:00:00Z",
+      "value": 8.891,
       "latitude": 53.2178,
       "longitude": 6.5789,
       "sensors_id": 61,
       "locations_id": 41
     },
     {
-      "datetime_utc": "2017-01-08T07:00:00+00:00",
+      "datetime_utc": "2017-01-08T07:00:00Z",
       "value": 214.1,
       "latitude": 52.17203333,
       "longitude": 22.27277778,
@@ -52,7 +52,7 @@
       "locations_id": 43
     },
     {
-      "datetime_utc": "2026-10-15T12:00:00+00:00",
+      "datetime_utc": "2026-10-15T12:00:00Z",
       "value": 15.0,
       "latitude": -33.049743798096,
       "longitude": -71.614167231712,
@@ -60,7 +60,7 @@
       "locations_id": 47
     },
     {
-      "datetime_utc": "2019-03-13T22:00:00+00:00",
+      "datetime_utc": "2019-03-13T22:00:00Z",
       "value": 162.0,
       "latitude": 47.9153833,
       "longitude": 106.89419440000002,
@@ -68,7 +68,7 @@
       "locations_id": 48
     },
     {
-      "datetime_utc": "2025-09-04T13:00:00+00:00",
+      "datetime_utc": "2025-09-04T13:00:00Z",
       "value": 2.7,
       "latitude": 51.938472000211014,
       "longitude": 4.430691999983553,
@@ -76,7 +76,7 @@
       "locations_id": 52
     },
     {
-      "datetime_utc": "2026-10-15T11:00:00+00:00",
+      "datetime_utc": "2026-10-15T11:00:00Z",
       "value": 18.0,
       "latitude": -36.923329602986,
       "longitude": -73.036132300941,
