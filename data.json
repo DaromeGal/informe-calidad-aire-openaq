@@ -1,5 +1,5 @@
 {
-  "fecha_generacion_utc": "2026-12-18T11:57:24.835555",
+  "fecha_generacion_utc": "2026-12-19T11:28:27.179511",
   "parametro": "PM2.5",
   "total_medidas": 10,
   "medidas": [
@@ -28,16 +28,16 @@
       "locations_id": 28
     },
     {
-      "datetime_utc": "2026-12-18T11:00:00Z",
-      "value": 4.211,
+      "datetime_utc": "2026-12-19T10:00:00Z",
+      "value": 1.313,
       "latitude": 52.1116,
       "longitude": 5.70842,
       "sensors_id": 50,
       "locations_id": 31
     },
     {
-      "datetime_utc": "2026-12-18T11:00:00Z",
-      "value": 8.099,
+      "datetime_utc": "2026-12-19T10:00:00Z",
+      "value": 1.961,
       "latitude": 53.2178,
       "longitude": 6.5789,
       "sensors_id": 61,
